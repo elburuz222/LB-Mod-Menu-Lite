@@ -8,6 +8,16 @@ A lightweight, standalone mod menu for **Shadow Fight 2: Project Eclipse** (`cor
 - **Unlimited Ability** — Removes the cooldown on your special ability button.
 - **Unlimited Ranged** — Removes the cooldown on ranged weapons (shurikens, kunai, etc.).
 
+## Screenshots
+### English
+![English](eng.jpg)
+
+### Türkçe
+![Türkçe](turkce.jpg)
+
+### Русский
+![Русский](rus.jpg)
+
 ## Languages
 Automatically switches between **English**, **Russian**, and **Turkish** based on your game language setting.
 
